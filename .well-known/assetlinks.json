@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "in.recsonbhadra.cricket",
+    "sha256_cert_fingerprints": ["7B:2C:EF:31:5F:5E:DC:F1:EF:93:28:3F:02:71:76:EB:05:D0:D4:87:33:5B:0C:9B:27:19:5A:95:09:CE:75:9B"]
+  }
+}]
